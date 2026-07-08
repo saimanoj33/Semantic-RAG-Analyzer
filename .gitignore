@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace / Model cache
+.cache/
+*.bin
+*.safetensors
+*.onnx
+
+# FAISS binary indexes and generated artifacts
+artifacts/
+*.faiss
+_test_artifacts/
+
+# Secrets
+.env
+*.pem
+*.key
